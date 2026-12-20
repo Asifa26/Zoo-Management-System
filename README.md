@@ -213,7 +213,7 @@ On first run, a default Admin account is created:
 | Name | Student ID |
 |---|---|
 | Abida Yeasmin Asifa | 20255103182 |
-| Mst. Sanjidah Afrin | 20255103185 |
+| Mst.Sanjidah Afrin | 20255103185 |
 | Humayra Hossan Jeba | 20255103166 |
 
 Developed as a university OOP course project.
