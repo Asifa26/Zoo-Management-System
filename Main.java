@@ -217,7 +217,7 @@ class PasswordUtil {
 }
 
 class Validator {
-    // Fixed regex: grouped properly so ^ and $ apply to all alternatives
+    
     private static final Pattern NID_PATTERN = Pattern.compile("^(?:\\d{10}|\\d{13}|\\d{17})$");
     private static final Pattern PASSPORT_PATTERN = Pattern.compile("^[A-Za-z]{1,2}\\d{6,8}$");
 
@@ -383,7 +383,6 @@ class FileHandler {
 // ==================== SERVICE CLASSES ====================
 class AuthService {
     private static final String USER_FILE = "users.csv";
-    // lowercase username -> [hashedPassword, role, staffId]
     private HashMap<String, String[]> users = new HashMap<>();
     private String currentUsername = "";
     private String currentRole = "";
