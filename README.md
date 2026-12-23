@@ -17,7 +17,7 @@ A console-based Zoo Management System written in **Java**, built around core Obj
 - [Advantages](#advantages)
 - [Limitations](#limitations)
 - [Future Work](#future-work)
-- [Team Members](#team-members)
+- [Team Members & Contributions](#team-members-&-contributors)
 
 ---
 
