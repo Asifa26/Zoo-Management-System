@@ -217,6 +217,3 @@ On first run, a default Admin account is created:
 | Humayra Hossan Jeba | 20255103166 | Input validation, custom exceptions, console menu system, and auto-backup thread |
 
 Developed as a university OOP course project.
-
-
-Developed as a university OOP course project.
