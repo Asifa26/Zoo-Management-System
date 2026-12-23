@@ -208,12 +208,15 @@ On first run, a default Admin account is created:
 
 ---
 
-## Team Members
+## Team Members & Contributions
 
-| Name | Student ID |
-|---|---|
-| Abida Yeasmin Asifa | 20255103182 |
-| Sanjidah Afrin | 20255103185 |
-| Humayra Hossan Jeba | 20255103166 |
+| Name | Student ID | Contributions |
+|---|---|---|
+| Abida Yeasmin Asifa | 20255103182 | Domain models, animal management, CSV file handling, and report writing |
+| Sanjidah Afrin | 20255103185 | Staff & enclosure management, feeding/vet tracking, revenue reporting, and testing |
+| Humayra Hossan Jeba | 20255103166 | Input validation, custom exceptions, console menu system, and auto-backup thread |
+
+Developed as a university OOP course project.
+
 
 Developed as a university OOP course project.
